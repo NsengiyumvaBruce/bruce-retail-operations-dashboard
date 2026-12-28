@@ -1,0 +1,20 @@
+import { useEffect, useState } from 'react';
+import { loadThemeMode, saveThemeMode, type ThemeMode } from '../utils/storage';
+
+export function useTheme() {
+  const [theme, setTheme] = useState<ThemeMode>(() => loadThemeMode());
+
+  useEffect(() => {
+    const root = document.documentElement;
+    if (theme === 'dark') {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
+    }
+    saveThemeMode(theme);
+  }, [theme]);
+
+  const toggleTheme = () => setTheme((prev) => (prev === 'light' ? 'dark' : 'light'));
+
+  return { theme, setTheme, toggleTheme, isDark: theme === 'dark' };
+}

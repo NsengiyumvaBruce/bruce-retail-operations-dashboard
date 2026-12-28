@@ -1,0 +1,6 @@
+{
+  "name": "BRUCE RETAIL LTD – Business Operations Dashboard",
+  "description": "Enterprise business operations, sales, expense, inventory, and financial intelligence dashboard for BRUCE RETAIL LTD (RWF) with Chart.js visualizations and LocalStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
